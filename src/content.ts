@@ -51,8 +51,8 @@ export const models = [
 
 /** Liquid Drag slides: bg = seamless backdrop colour of the photo, color = title colour */
 export const campaigns = [
-  { title: "BLUSH", image: img("looks/look-01"), background: "#ecd3cd", color: "#5c2a3a", imageScale: 1.1 },
   { title: "MAUVE", image: img("looks/look-02"), background: "#cdb3b6", color: "#2b1a20", imageScale: 1.1 },
+  { title: "BLUSH", image: img("looks/look-01"), background: "#ecd3cd", color: "#5c2a3a", imageScale: 1.1 },
   { title: "CHAMPAGNE", image: img("looks/look-03"), background: "#e6d5bd", color: "#4a3426", imageScale: 1.1 },
   { title: "IVOIRE", image: img("looks/look-04"), background: "#efe6dc", color: "#8f4a5c", imageScale: 1.1 },
 ];
@@ -69,7 +69,7 @@ export const editorial = {
   ],
 };
 
-export const statement = { text: "Presence", caption: "Drag the word. Feel the room." };
+export const statement = { text: brand.name, caption: "Drag the name. Feel the room." };
 
 export const contact = {
   eyebrow: "Work with us",
