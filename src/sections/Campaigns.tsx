@@ -5,7 +5,7 @@ import { campaigns } from "@/content";
 
 export default function Campaigns() {
   return (
-    <section id="campaigns" className="bg-paper-alt">
+    <section id="campaigns" className="bg-paper">
       <div className="mx-auto max-w-7xl px-[var(--gutter)] pt-[var(--section-pad)] pb-10">
         <Reveal>
           <p className="eyebrow mb-4">Campaigns</p>

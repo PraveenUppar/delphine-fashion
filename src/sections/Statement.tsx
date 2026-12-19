@@ -4,7 +4,7 @@ import { statement } from "@/content";
 
 export default function Statement() {
   return (
-    <section className="bg-paper-alt py-[var(--section-pad)]">
+    <section className="bg-paper py-[var(--section-pad)]">
       <LazyMount className="h-[44svh] min-h-[280px] w-full">
         <TechText
           text={statement.text}

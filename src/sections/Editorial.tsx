@@ -1,19 +1,10 @@
-import HoloMosaic from "@/components/HoloMosaic";
 import TextLoop from "@/components/TextLoop";
-import LazyMount from "@/components/LazyMount";
 import Reveal from "@/components/Reveal";
-import { useReducedMotion } from "@/hooks/useReducedMotion";
 import { editorial } from "@/content";
 
 export default function Editorial() {
-  const reduced = useReducedMotion();
   return (
-    <section className="relative isolate overflow-hidden py-[var(--section-pad)]">
-      <LazyMount className="absolute inset-0 -z-10 opacity-60">
-        <HoloMosaic color="#d9a3b0" metalColor="#f3d9d3" spectrum="pearl" lightMode paused={reduced} fade={0.5} />
-      </LazyMount>
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-paper via-paper/50 to-paper" />
-
+    <section className="relative overflow-hidden bg-paper-alt py-[var(--section-pad)]">
       <div className="relative mx-auto max-w-7xl px-[var(--gutter)]">
         <Reveal>
           <p className="eyebrow mb-4">{editorial.eyebrow}</p>

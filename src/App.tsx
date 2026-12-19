@@ -17,9 +17,9 @@ export default function App() {
       <main>
         <Hero />
         <Marquee />
-        <Models />
-        <Label />
         <Campaigns />
+        <Label />
+        <Models />
         <Editorial />
         <Statement />
         <Contact />

@@ -1,10 +1,18 @@
 import CircularCarousel from "@/components/CircularCarousel";
+import HoloMosaic from "@/components/HoloMosaic";
+import LazyMount from "@/components/LazyMount";
+import { useReducedMotion } from "@/hooks/useReducedMotion";
 import Reveal from "@/components/Reveal";
 import { models } from "@/content";
 
 export default function Models() {
+  const reduced = useReducedMotion();
   return (
-    <section id="models" className="relative overflow-hidden py-[var(--section-pad)]">
+    <section id="models" className="relative isolate overflow-hidden py-[var(--section-pad)]">
+      <LazyMount className="absolute inset-0 -z-10 opacity-60">
+        <HoloMosaic color="#d9a3b0" metalColor="#f3d9d3" spectrum="pearl" lightMode paused={reduced} fade={0.5} />
+      </LazyMount>
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-paper via-paper/50 to-paper" />
       <div className="mx-auto max-w-7xl px-[var(--gutter)]">
         <Reveal>
           <p className="eyebrow mb-4">The Roster</p>
