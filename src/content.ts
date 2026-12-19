@@ -29,6 +29,8 @@ export const hero = {
   rotating: ["command rooms", "own the light", "define seasons", "tell stories"],
   sub: "A boutique model agency and fashion label. A curated roster of editorial, runway and beauty talent, dressed in our own collection.",
   cta: "Meet the roster",
+  video: "/images/vid-01.mp4",
+  poster: img("looks/look-01"),
   badge: "BOOK NOW • BOOK NOW • ",
 };
 
