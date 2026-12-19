@@ -1,6 +1,5 @@
 import GhostFibers from "@/components/GhostFibers";
 import RotatingText from "@/components/RotatingText";
-import CircularText from "@/components/CircularText";
 import LazyMount from "@/components/LazyMount";
 import { Button } from "@/components/ui/button";
 import { useReducedMotion } from "@/hooks/useReducedMotion";
@@ -69,9 +68,6 @@ export default function Hero() {
         </div>
       </div>
 
-      <div className="absolute bottom-10 left-[calc(var(--gutter)+min(60%,48rem)-3.5rem)] z-10 hidden text-rose xl:block">
-        <CircularText text={hero.badge} size={120} fontSize={11} spinDuration={22} color="#8f4a5c" onHover="slowDown" />
-      </div>
     </section>
   );
 }

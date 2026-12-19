@@ -31,7 +31,6 @@ export const hero = {
   cta: "Meet the roster",
   video: "/images/vid-01.mp4",
   poster: img("looks/look-01"),
-  badge: "BOOK NOW • BOOK NOW • ",
 };
 
 export const marquee = ["Editorial", "Runway", "Couture", "Ready-to-wear", "Campaign", "Lookbook"];
